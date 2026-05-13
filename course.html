@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <h1 id="log">LEARNING</h1>
+        <nav id="navBar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1 class="courseHead">Available Courses</h1>
+    <div id="courseContainer"></div>
+    <div id="courseDetails">
+        <h3>Course Description:</h3>
+        <p id="detailsText"></p>
+    </div>
+
+    <hr>
+    <div class="addCourseContainer">
+        <h3 class="courseHead">Add New Course (Admin)</h3>
+        <form action="" id="addCourseForm">
+            <input type="text" id="newCourseName" placeholder="Course Name" required>
+            <input type="text" id="newInstructor" placeholder="Instructor" required>
+            <input type="text" id="newGrade" placeholder="Grade" required>
+            <input type="text" id="newDesc" placeholder="Description" required>
+            <button type="submit" id="addCourseButton">Add Course</button>
+        </form>
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+   
+  

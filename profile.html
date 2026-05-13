@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 id="log">LEARNING</h1>
+        <nav id="navBar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+       <div class="container">
+        <h1 class="courseHead"> Student Dashboard</h1>
+
+        <div class="profile-card">
+            <img src="photos/images.jpg" alt="Student Photo" id="studentPhoto">
+            <div class="student-details">
+                <p><strong>Name :</strong> Sara Ahmadi</p>
+                <p><strong> Age : </strong> 18</p>
+                <p><strong> Grade :</strong> 12 th</p>
+                <p><strong> Status :</strong> <span id="currentStatus">Active</span></p>
+            </div>
+        </div>
+
+            <hr>
+
+            <div class="contact-section">
+                <h3> Contact Information</h3>
+                <div id="contact-info" class="info-box"> For more information click on the buttons</div>
+                
+                <div class="buttons">
+                    <button id="showEmail">Show Email</button>
+                    <button id="showPhone"> Show Mobile Numeber</button>
+                    <button id="hideContact"> Hide Information</button>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="admin-panel">
+                <h3> Adminstration Panel (Update Status)</h3>
+                <input type="text" id="new-status-input" placeholder="type a stattus...">
+                <button id="update-status-btn">Update Status</button>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
